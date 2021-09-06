@@ -33,7 +33,7 @@ Packages that are not included in the image
 
 1. [seqkit](https://bioinf.shenwei.me/seqkit/) (Download the single binary file to avoid installing `go`)
 
-Packages not installed because tailored images are better
+Selected images
 
 1. [broadinstitute/gatk](https://hub.docker.com/r/broadinstitute/gatk)
 1. [broadinstitute/picard](https://hub.docker.com/r/broadinstitute/picard)
