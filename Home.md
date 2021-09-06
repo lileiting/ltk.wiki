@@ -51,4 +51,4 @@ Singularity commands to pull the above images
     singularity pull docker://dfam/tetools
     singularity pull docker://quay.io/biocontainers/maker:3.01.03--pl5262h8f1cd36_1
     singularity pull docker://medicinalgenomics/ltr_finder
-    singularity pull docker://r-base
+    singularity pull docker://r-base:4.1.0
