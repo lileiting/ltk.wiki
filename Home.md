@@ -40,3 +40,15 @@ Selected images
 1. [dfam/tetools](https://hub.docker.com/r/dfam/tetools): RepeatMasker, RepeatModeler, LTR_retriever, RepeatScout, RECON, cd-hit, coseg, genometools, hmmer, mafft, rmblast, trf
 1. [biocontainers/maker](https://quay.io/repository/biocontainers/maker?tab=tags)
 1. [medicinalgenomics/ltr_finder](https://hub.docker.com/r/medicinalgenomics/ltr_finder)
+1. [r-base](https://hub.docker.com/_/r-base)
+
+
+Singularity commands to pull the above images
+
+    singularity pull docker://ghcr.io/lileiting/ltk:main
+    singularity pull docker://broadinstitute/gatk
+    singularity pull docker://broadinstitute/picard
+    singularity pull docker://dfam/tetools
+    singularity pull docker://quay.io/biocontainers/maker:3.01.03--pl5262h8f1cd36_1
+    singularity pull docker://medicinalgenomics/ltr_finder
+    singularity pull docker://r-base
