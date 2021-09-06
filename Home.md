@@ -29,13 +29,14 @@ This is an image that built on [homebrew/brew](https://hub.docker.com/r/homebrew
 1. brewsci/bio/star-aligner
 1. brewsci/bio/subread
 
-Packages not installed because single binary file is enough
+Packages that are not included in the image
 
-1. [seqkit](https://bioinf.shenwei.me/seqkit/)
+1. [seqkit](https://bioinf.shenwei.me/seqkit/) (Download the single binary file to avoid installing `go`)
 
 Packages not installed because tailored images are better
 
 1. [broadinstitute/gatk](https://hub.docker.com/r/broadinstitute/gatk)
+1. [broadinstitute/picard](https://hub.docker.com/r/broadinstitute/picard)
 1. [dfam/tetools](https://hub.docker.com/r/dfam/tetools): RepeatMasker, RepeatModeler, LTR_retriever, RepeatScout, RECON, cd-hit, coseg, genometools, hmmer, mafft, rmblast, trf
 1. [biocontainers/maker](https://quay.io/repository/biocontainers/maker?tab=tags)
 1. [medicinalgenomics/ltr_finder](https://hub.docker.com/r/medicinalgenomics/ltr_finder)
