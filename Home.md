@@ -5,6 +5,7 @@ This is an image that built on [homebrew/brew](https://hub.docker.com/r/homebrew
 **Installed packages**:
 
 1. samtools
+1. bcftools
 1. vcftools
 1. diamond
 1. freebayes
