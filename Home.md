@@ -11,7 +11,6 @@ This is an image that built on [homebrew/brew](https://hub.docker.com/r/homebrew
 1. freebayes
 1. lastz
 1. minimap2
-1. bcftools
 1. muscle
 1. prank
 1. bowtie2
