@@ -28,6 +28,7 @@ This is an image that built on [homebrew/brew](https://hub.docker.com/r/homebrew
 1. datamash
 1. brewsci/bio/star-aligner
 1. brewsci/bio/subread
+1. brewsci/bio/last
 
 Packages that are not included in the image
 
