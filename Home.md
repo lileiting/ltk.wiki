@@ -19,7 +19,6 @@ This is an image that built on [homebrew/brew](https://hub.docker.com/r/homebrew
 1. minimap2
 1. muscle
 1. raxml
-1. prank
 1. bowtie2
 1. mummer
 1. star-aligner
