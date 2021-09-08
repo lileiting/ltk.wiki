@@ -18,14 +18,13 @@ This is an image that built on [homebrew/brew](https://hub.docker.com/r/homebrew
 1. lastz
 1. minimap2
 1. muscle
-1. mrbayes
 1. raxml
 1. prank
 1. bowtie2
 1. mummer
-1. brewsci/bio/star-aligner
-1. brewsci/bio/subread
-1. brewsci/bio/last
+1. star-aligner
+1. subread
+1. last
 
 Packages that are not included in the image
 
