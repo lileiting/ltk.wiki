@@ -14,7 +14,6 @@ This is an image that built on [homebrew/brew](https://hub.docker.com/r/homebrew
 1. vcftools
 1. diamond
 1. freebayes
-1. lastz
 1. minimap2
 1. muscle
 1. raxml
