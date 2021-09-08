@@ -26,6 +26,7 @@ This is an image that built on [homebrew/brew](https://hub.docker.com/r/homebrew
 1. htop
 1. glances
 1. parallel
+1. texlive
 1. brewsci/bio/star-aligner
 1. brewsci/bio/subread
 1. brewsci/bio/last
