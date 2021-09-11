@@ -18,6 +18,7 @@ This is an image that built on [homebrew/brew](https://hub.docker.com/r/homebrew
 1. muscle
 1. raxml
 1. gnuplot
+1. busco
 1. bowtie2
 1. mummer
 1. star-aligner
