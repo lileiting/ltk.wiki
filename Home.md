@@ -1,6 +1,6 @@
 # ltk
 
-This is an image that built on [homebrew/brew](https://hub.docker.com/r/homebrew/brew).
+This is an image that built upon [homebrew/brew](https://hub.docker.com/r/homebrew/brew).
 
 **Installed packages**:
 
